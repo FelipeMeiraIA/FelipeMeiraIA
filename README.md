@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Felipe Meira — IA aplicada, agentes e produto" width="100%">
+  <img src="assets/banner.svg" alt="Felipe Meira — AI Engineer e Product Engineer" width="100%">
 </p>
 
-Lidero tecnologia na **AGES Bioactive** e ainda escrevo o código. Meu trabalho
-é tirar IA do protótipo bonito e colocar na operação de verdade: agentes,
-automações e produtos que pessoas usam todo dia — com validação, supervisão
-humana onde importa e entrega em produção.
+Sou **AI Engineer** e **Product Engineer**: lidero tecnologia na **Ages Bioactive**
+e ainda escrevo o código. Meu trabalho é tirar IA do protótipo bonito e colocar
+na operação de verdade — agentes, automações e produtos que pessoas usam todo
+dia, com validação, supervisão humana onde importa e entrega em produção.
+Na prática, muito disso é **GTM AI Engineering**: sistemas de IA ligados a
+crescimento, vendas e operação, não demo de laboratório.
 
 [Site](https://felipe-meira-site.vercel.app) ·
 [LinkedIn](https://www.linkedin.com/in/felipe-meira-2b38ab244/) ·
@@ -34,7 +36,7 @@ ou aprendizado aberto por mês, conectado ao que publico no LinkedIn.
 
 ## Trajetória
 
-- **AGES Bioactive** — Head de Tecnologia desde fev/2026; antes, AI Engineer / full stack (2025–2026). CRM, sistema operacional de empresa e agentes de IA em produção
+- **Ages Bioactive** — Head de Tecnologia desde fev/2026; antes, AI Engineer / full stack (2025–2026). CRM, sistema operacional de empresa e agentes de IA em produção
 - **Agência IA** — fundador (2023–2025): soluções de IA e automação para empresas
 - **Engenharia de Software** — Instituto Infnet, em curso
 
@@ -49,5 +51,5 @@ Docker · Vercel · LLMs e agentes de IA
 
 ---
 
-<sub>Quer trocar ideia sobre IA aplicada, agentes ou produto? Me chama no
+<sub>Quer trocar ideia sobre AI Engineering, GTM AI ou produto? Me chama no
 <a href="https://www.linkedin.com/in/felipe-meira-2b38ab244/">LinkedIn</a>.</sub>
