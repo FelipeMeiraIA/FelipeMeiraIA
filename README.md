@@ -1,89 +1,44 @@
-<div align="center">
+# Felipe Meira
 
-# 👨‍💻 Felipe Meira
+### Head de Tecnologia na AGES Bioactive · IA aplicada, agentes e produtos digitais
 
-### Full Stack Developer & AI Engineer
+Construo sistemas de IA que saem do protótipo e entram na operação: agentes,
+automações, integrações e produtos web/mobile — do desenho da arquitetura
+à entrega em produção, liderando tecnologia e ainda escrevendo código.
 
-[![Website](https://img.shields.io/badge/Website-felipemeiraia.com.br-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://felipemeiraia.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FelipeMeira-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-meira-2b38ab244/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=FelipeMeira&color=blueviolet&style=for-the-badge)
-
-</div>
+São Paulo, Brasil · [LinkedIn](https://www.linkedin.com/in/felipe-meira-2b38ab244/) · [Site](https://felipe-meira-site.vercel.app)
 
 ---
 
-## 🎯 Sobre
+## O que eu construo
 
-Dev full stack especializado em **IA Generativa** e **automação inteligente**. Construo soluções escaláveis do frontend ao backend, integrando LLMs e sistemas multi-agentes para resolver problemas reais.
+- **Agentes de IA e automação** — fluxos multi-etapa com validação, ferramentas e supervisão humana onde importa
+- **Produtos digitais** — Next.js/React/TypeScript, APIs, Supabase/PostgreSQL, mobile-first e Wear OS
+- **Sistemas para operação real** — CRM, sistema operacional de empresa e integrações entre ferramentas
+- **Engenharia com agentes de código** — specs testáveis, loops de validação e revisão por evidência (testes, screenshots, QA no aparelho)
 
+## Construindo agora
 
-## 🛠️ Tech Stack
+- **Site pessoal** — portfólio, blog e acervo com Next.js, React e Three.js: [felipe-meira-site.vercel.app](https://felipe-meira-site.vercel.app)
+- **Forma** — app de treino mobile-first com relógio Wear OS offline-first (repositório privado, abrindo partes em público ao longo de 2027)
+- **Design systems e engenharia com agentes** — referências, templates e aprendizados que vou publicando aqui
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## Trajetória
 
-### Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+- **AGES Bioactive** — Head de Tecnologia (desde fev/2026); antes, AI Engineer / full stack (2025–2026)
+- **Agência IA** — fundador (2023–2025): soluções de IA e automação para empresas
+- **Engenharia de Software** — Instituto Infnet (em curso)
 
-### AI & ML
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/🦜_LangChain-2C3E50?style=for-the-badge)
-![CrewAI](https://img.shields.io/badge/🚀_CrewAI-FF6B6B?style=for-the-badge)
+Parte relevante do meu trabalho vive em repositórios privados e da empresa.
+Aqui eu publico o que pode ser aberto: projetos próprios, demos sanitizados,
+ferramentas e aprendizados de engenharia.
 
-### Databases & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Stack principal
+
+TypeScript · React · Next.js · Node.js · Python · PostgreSQL/Supabase ·
+Docker · Vercel · LLMs e agentes de IA
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FelipeMeira&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeMeira&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FelipeMeira&theme=tokyonight" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FelipeMeira&theme=tokyo-night&hide_border=true" width="100%"/>
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=FelipeMeira&repo=seu-projeto-1&theme=tokyonight)](https://github.com/FelipeMeira/seu-projeto-1)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=FelipeMeira&repo=seu-projeto-2&theme=tokyonight)](https://github.com/FelipeMeira/seu-projeto-2)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=FelipeMeira&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1" />
-</div>
-
----
-
-
-<div align="center">
-  
-### 💻 "Code is poetry, AI is the future"
-
-</div>
+<sub>Construindo em público em 2027: um projeto ou aprendizado aberto por mês,
+conectado ao que publico no LinkedIn.</sub>
