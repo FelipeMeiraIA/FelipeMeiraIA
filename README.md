@@ -13,6 +13,14 @@ crescimento, vendas e operação, não demo de laboratório.
 [LinkedIn](https://www.linkedin.com/in/felipe-meira-2b38ab244/) ·
 São Paulo, Brasil
 
+## Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipeMeiraIA/FelipeMeiraIA/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelipeMeiraIA/FelipeMeiraIA/output/github-contribution-grid-snake.svg">
+  <img alt="Gráfico animado de contribuições do FelipeMeiraIA no GitHub" src="https://raw.githubusercontent.com/FelipeMeiraIA/FelipeMeiraIA/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
 ## Trajetória
 
 - **Ages Bioactive** — Head de Tecnologia desde fev/2026; antes, AI Engineer / full stack (2025–2026). CRM, sistema operacional de empresa e agentes de IA em produção
