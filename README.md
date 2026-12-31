@@ -9,7 +9,7 @@ dia, com validação, supervisão humana onde importa e entrega em produção.
 Na prática, muito disso é **GTM AI Engineering**: sistemas de IA ligados a
 crescimento, vendas e operação, não demo de laboratório.
 
-[Site](https://felipe-meira-site.vercel.app) ·
+[Site](https://felipemeiraia.com.br) ·
 [LinkedIn](https://www.linkedin.com/in/felipe-meira-2b38ab244/) ·
 São Paulo, Brasil
 
