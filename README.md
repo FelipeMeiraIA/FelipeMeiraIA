@@ -13,27 +13,6 @@ crescimento, vendas e operação, não demo de laboratório.
 [LinkedIn](https://www.linkedin.com/in/felipe-meira-2b38ab244/) ·
 São Paulo, Brasil
 
-## Construindo agora
-
-| Projeto | O que é | Estado |
-| --- | --- | --- |
-| [Site pessoal](https://felipe-meira-site.vercel.app) | Portfólio, blog e acervo com Next.js, React e Three.js — scroll como câmera | No ar |
-| **Forma** | App de treino mobile-first com relógio Wear OS offline-first: registrar série sem sinal, sincronizar depois | Em construção, abrindo partes em público em 2027 |
-| **Design systems premium** | Referências e tokens mobile-first que uso nos meus produtos | Publicando aqui |
-| **Engenharia com agentes** | Meu método para delegar código a agentes sem perder o controle | Publicando aqui |
-
-## Como eu trabalho
-
-Agente de código sem processo vira gerador de retrabalho. O meu fluxo:
-
-1. **Spec primeiro** — requisitos testáveis e critérios de aceite antes de implementar
-2. **Loop de validação** — quem implementa entrega já verificado: testes, build, screenshot
-3. **Revisão por evidência** — eu aprovo vendo a coisa real funcionando, não lendo relatório
-4. **Humano decide o irreversível** — produto, gosto, custo e publicação não se delegam
-
-É esse processo que vou documentando em público ao longo de 2027, um projeto
-ou aprendizado aberto por mês, conectado ao que publico no LinkedIn.
-
 ## Trajetória
 
 - **Ages Bioactive** — Head de Tecnologia desde fev/2026; antes, AI Engineer / full stack (2025–2026). CRM, sistema operacional de empresa e agentes de IA em produção
@@ -43,11 +22,6 @@ ou aprendizado aberto por mês, conectado ao que publico no LinkedIn.
 Parte relevante do meu trabalho vive em repositórios privados e da empresa.
 Aqui vai o que pode ser aberto: projetos próprios, demos sanitizados,
 ferramentas e aprendizados de engenharia.
-
-## Stack do dia a dia
-
-TypeScript · React · Next.js · Node.js · Python · PostgreSQL/Supabase ·
-Docker · Vercel · LLMs e agentes de IA
 
 ---
 
